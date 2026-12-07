@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.nb[ci]
+.venv/
+*_repro*/
+large_*/
+*.log
+runs/
+*.npz
+*.pt
+logical_models/
+complement_models/
+fisher_compare/
+source_examples/
+results/
